@@ -26,10 +26,11 @@ An AWS pipeline that cleans messy bank data, monitors itself, and predicts which
 Full list: [data_issues.md](data_issues.txt)
 
 ## 📈 Results
-- ✅ 20,003 rows read, 3 duplicates removed, 10,000 clean customers
-- 🎯 PR-AUC: 0.87 (guessing scores 0.20)
-- 📞 Contacting the riskiest 20% of customers reaches 85% of those who leave
-
+If we contact only the riskiest 10% of customers:
+- 🎯 **Precision: 82%** of the people we contact were going to leave (random: 20%, so 4x better)
+- 📞 **Recall: 40%** of everyone who leaves gets contacted (random: 10%, max possible: ~49%)
+- 📊 **PR-AUC: 0.87** (random: 0.20)
+  
 ## 📊 Dashboards
 
 ### Pipeline health
